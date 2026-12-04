@@ -7,7 +7,6 @@ The a messenger is a digital communication tool that allows you to always be in 
 ![Welcome](/public/readme/welcome.jpg)
 
 
-
 ## Features:
 
 1. **Interface:**
@@ -16,8 +15,8 @@ The a messenger is a digital communication tool that allows you to always be in 
    - Search by name.
    - Ability to write messages to other users of the application.
    - Access the chat with each user.
-   - Display of user status (online/offline).
-   - WebSocket integration for real-time updates.
+   - Display of user status (`online`/`offline`).
+   - `WebSocket` integration for real-time updates.
    - New message counter for unread messages.
    - Sound notification for incoming messages.
    - Customizable appearance of the app, including:
@@ -66,7 +65,7 @@ The a messenger is a digital communication tool that allows you to always be in 
 2. **Development of functionality:**
 
    - Implement basic features such as searching, writing, editing and deleting messages.
-   - Displaying user status (online/offline) in real-time using WebSocket.
+   - Displaying user status (`online`/`offline`) in real-time using `WebSocket`.
    - Implementing a notification system with a sound alert for incoming messages.
    - New message counter to track unread messages.
    - Personalization of the app’s appearance, including color schemes and background images.
@@ -86,7 +85,6 @@ The a messenger is a digital communication tool that allows you to always be in 
 ![Modal](/public/readme/modal.jpg)
 
 
-
 ## Advantages of using:
 
 - Easy access to chats with important people.
@@ -94,7 +92,7 @@ The a messenger is a digital communication tool that allows you to always be in 
 - Saving time in communication.
 - The ability to quickly respond thanks to a convenient interface.
 - Personalization options for a more comfortable user experience.
-- Real-time updates with WebSocket.
+- Real-time updates with `WebSocket`.
 - Sound notifications for incoming messages.
 - Visual indication of online users and new message counter.
 
@@ -106,43 +104,43 @@ The a messenger is a digital communication tool that allows you to always be in 
 
 1. **Programming languages:**
 
-   - **JavaScript**
-   - **TypeScript**
+   - `JavaScript`
+   - `TypeScript`
 
 2. **Frameworks and Libraries:**
-   - **Next.js**
-   - **App Router**
-   - **Redux**
-   - **SASS**
-   - **Tailwind CSS**
+   - `Next.js`
+   - `App Router`
+   - `Redux`
+   - `SASS`
+   - `Tailwind CSS`
    
 3. **Databases:**
 
-   - **MongoDB**
+   - `MongoDB`
 
 4. **API Integration:**
 
-   - **SMTP**
-   - **WebSocket**
+   - `SMTP`
+   - `WebSocket`
 
 5. **Safety:**
 
-   - **HTTPS**
-     **bcrypt**
+   - `HTTPS`
+   - `bcrypt`
 
 6. **Other technologies:**
 
-   - **Git**
-   - **Cloudinary**
+   - `Git`
+   - `Cloudinary`
 
 7. **Adaptability:**
-   - **CSS Media Queries**
-   - **Flexbox**
-   - **Grid**
-   - **Tailwind CSS Utilities**
+   - `CSS Media Queries`
+   - `Flexbox`
+   - `Grid`
+   - `Tailwind CSS Utilities`
 
 ---
 
 The project involves the creation of a convenient and secure tool for storing communication with the ability to add photos, edit and quickly access chats. The program provides high security through encryption, as well as adaptive design for various devices. The project includes stages of interface development, functionality, testing, and support, along with personalization options and user status features to enhance the user experience.
 
-With WebSocket integration, users will experience real-time updates, online status visibility, and an unread message counter, along with sound notifications for new messages, making the messenger more interactive and responsive.
+With `WebSocket` integration, users will experience real-time updates, online status visibility, and an unread message counter, along with sound notifications for new messages, making the messenger more interactive and responsive.
