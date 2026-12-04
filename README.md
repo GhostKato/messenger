@@ -1,14 +1,14 @@
 # Individual project: messenger
 
-### Description:
+## Description:
 
 The a messenger is a digital communication tool that allows you to always be in touch. This project aims to create a convenient, intuitive application for quick access to the messages of important people in your life or business.
 
 ![Welcome](/public/readme/welcome.jpg)
 
----
 
-### Features:
+
+## Features:
 
 1. **Interface:**
 
@@ -51,11 +51,11 @@ The a messenger is a digital communication tool that allows you to always be in 
 
    - The application is optimized for various devices such as smartphones, tablets and desktops. Thanks to the adaptive design, users can comfortably use the application on any screen, while maintaining convenience and functionality.
 
----
+
 
 ![Registration-variant](/public/readme/registration-variant.jpg)
 
-### Stages of implementation:
+## Stages of implementation:
 
 1. **Interface design:**
 
@@ -85,9 +85,9 @@ The a messenger is a digital communication tool that allows you to always be in 
 
 ![Modal](/public/readme/modal.jpg)
 
----
 
-### Advantages of using:
+
+## Advantages of using:
 
 - Easy access to chats with important people.
 - Improve the organization of personal and working contacts.
@@ -100,9 +100,9 @@ The a messenger is a digital communication tool that allows you to always be in 
 
 ![Message1](/public/readme/message1.jpg)
 
----
 
-### Technologies used:
+
+## Technologies used:
 
 1. **Programming languages:**
 
