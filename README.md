@@ -1,4 +1,4 @@
-# Individual project: messenger
+# Individual project: Messenger
 
 ## Description:
 
