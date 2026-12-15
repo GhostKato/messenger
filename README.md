@@ -2,124 +2,135 @@
 
 ## Description:
 
-The a messenger is a digital communication tool that allows you to always be in touch. This project aims to create a convenient, intuitive application for quick access to the messages of important people in your life or business.
+Messenger is a real-time digital communication web application that allows you to stay in touch effortlessly. This project aims to create a convenient, intuitive, and customizable platform for instant messaging with important people in your personal life or business.
 
 ![Welcome](/public/readme/welcome.png)
 
 ## Features:
 
-1. **Interface:**
-   - Simple and convenient design.
-   - Search by name.
-   - Ability to write messages to other users of the application.
-   - Access the chat with each user.
-   - Display of user status (`online`/`offline`).
-   - `WebSocket` integration for real-time updates.
-   - New message counter for unread messages.
-   - Sound notification for incoming messages.
-   - Customizable appearance of the app, including:
-     - Changing the sidebar color.
-     - Modifying the message background color.
-     - Setting a background image for the chat.
-     - Personalizing the color scheme of interactive elements.
-
-![Registration](/public/readme/registration.png)
-
-2. **Add photos:**
-   - Each user can set his own photo, which makes it easier to search and recognize.
-
-![Login](/public/readme/login.png)
-
-3. **Editing and deleting:**
-   - Easily edit or delete your posts.
+1. **Welcome Screen & Video Slider:**
+   - Interactive welcome page with an auto-playing video carousel (`Slider`) and quick navigation to registration or login.
+   - Personalized greeting screen with user avatar and automatic 3-second countdown redirect to chats after signing in.
 
 ![Welcome-user](/public/readme/welcome-user.png)
 
-4. **Safety:**
-   - Protection of personal data through encryption and access to the application by password.
-   - The ability to change user data through a special form that allows you to edit the name, email and photo.
+2. **User Registration:**
+   - Account creation form with email, display name, and password fields.
+
+![Registration](/public/readme/registration.png)
+
+- Real-time client-side form validation powered by `Formik` and `Yup`.
+
+![Registration-variant](/public/readme/registration-variant.png)
+
+3. **User Login & Session Persistence:**
+   - Secure sign-in form with persistent sessions via HTTP cookies (`js-cookie`) and automatic token refresh.
+
+![Login](/public/readme/login.png)
+
+- Instant validation feedback for credentials before submission.
+
+![Login-variant](/public/readme/login-variant.png)
+
+4. **Contacts Sidebar & Real-Time Status:**
+   - Searchable user list with instant filtering by name.
+   - Live `online` / `offline` status indicators updated in real time via `Socket.IO` (`WebSocket`).
+   - Unread message counters per contact and audio notification alerts (`/sounds/message.mp3`) for incoming messages.
+
+![Sidebar](/public/readme/sidebar.png)
+
+5. **Customizable Themes & Appearance:**
+   - Personalize the interface in real time with settings saved in `localStorage`:
+     - **Main / Sidebar color:** `Midnight Blue`, `Storm Gray`, `Zest Orange`, `Garnet Red`.
+     - **Message color:** `Purple`, `Green`, `Yellow`, `Blue`.
+     - **Interaction color:** `Pulse Red`, `Astral Purple`, `Lightning Yellow`, `Velocity Green`.
+     - **Chat wallpaper:** 4 selectable background images.
+
+![Themes](/public/readme/themes.png)
+
+6. **Profile Management & Photo Upload:**
+   - Update user profile details (name, email, password) and upload a custom avatar with live image preview via a modal form (`Cloudinary` integration).
+
+![Modal](/public/readme/modal.png)
+
+7. **Real-Time Messaging:**
+   - Instant message delivery and live updates synchronized via `WebSocket`.
 
 ![Message](/public/readme/message.png)
 
-5. **Adaptive design:**
-   - The application is optimized for various devices such as smartphones, tablets and desktops. Thanks to the adaptive design, users can comfortably use the application on any screen, while maintaining convenience and functionality.
+8. **Editing & Deleting Messages:**
+   - Inline message editing and deletion controls for sent messages with instant updates for both users.
 
-![Registration-variant](/public/readme/registration-variant.png)
+![Message edit](/public/readme/message-edit.png)
+
+9. **Adaptive Design:**
+   - Responsive mobile-first layout (`ScreenSizeProvider` + CSS Grid + Tailwind CSS) that seamlessly switches between single-pane mobile navigation and split-screen tablet/desktop chat views.
 
 ## Stages of implementation:
 
 1. **Interface design:**
-   - Developing interface layouts, choosing colors and fonts, creating a convenient menu and navigation.
+   - Developing responsive layouts for welcome, authentication, sidebar, and chat pages.
+   - Building a dynamic CSS custom property theme engine (`SASS` + `Tailwind CSS`) with animated gradient backgrounds.
 
-![Login-variant](/public/readme/login-variant.png)
-
-2. **Development of functionality:**
-   - Implement basic features such as searching, writing, editing and deleting messages.
-   - Displaying user status (`online`/`offline`) in real-time using `WebSocket`.
-   - Implementing a notification system with a sound alert for incoming messages.
-   - New message counter to track unread messages.
-   - Personalization of the app’s appearance, including color schemes and background images.
-
-![Sidebar](/public/readme/sidebar.png)
+2. **Functionality development:**
+   - Integrating `REST API` (`Axios`) and `Socket.IO` (`WebSocket`) for real-time messaging, unread notifications, and live user statuses.
+   - Implementing user authentication, cookie-based session persistence, and `Cloudinary` avatar uploads.
+   - Adding real-time user search, sound notifications, and persistent theme customization.
 
 3. **Testing:**
-   - Conducting tests to ensure stable operation of the application on different devices.
-
-![Themes](/public/readme/themes.png)
+   - Conducting cross-device and real-time `WebSocket` synchronization tests across mobile, tablet, and desktop viewports.
 
 4. **Launch and support:**
-   - Publish the application and then update to improve functionality based on user feedback.
-
-![Modal](/public/readme/modal.png)
+   - Deploying the `Next.js` production build and maintaining features based on user feedback.
 
 ## Advantages of using:
 
-- Easy access to chats with important people.
-- Improve the organization of personal and working contacts.
-- Saving time in communication.
-- The ability to quickly respond thanks to a convenient interface.
-- Personalization options for a more comfortable user experience.
-- Real-time updates with `WebSocket`.
-- Sound notifications for incoming messages.
-- Visual indication of online users and new message counter.
-
-![Message edit](/public/readme/message-edit.png)
+- Instant real-time messaging powered by `Socket.IO` (`WebSocket`).
+- Live `online`/`offline` presence indicators and unread message badges with sound alerts.
+- Deep visual personalization with selectable color themes and chat wallpapers.
+- Easy message editing and deletion in real time.
+- Profile customization with avatar upload and live preview.
+- Responsive interface adapted for smartphones, tablets, and desktops.
 
 ## Technologies used:
 
 1. **Programming languages:**
-   - `JavaScript`
    - `TypeScript`
+   - `JavaScript`
 
 2. **Frameworks and Libraries:**
-   - `Next.js`
-   - `App Router`
-   - `Redux`
-   - `SASS`
+   - `Next.js 15` (`App Router`)
+   - `React 19`
+   - `Redux Toolkit` & `React Redux`
+   - `Socket.IO Client`
+   - `Formik` & `Yup`
+   - `Axios`
    - `Tailwind CSS`
-3. **Databases:**
+   - `SASS / SCSS`
+
+3. **Databases & Storage:**
    - `MongoDB`
+   - `Cloudinary` (avatar storage)
 
 4. **API Integration:**
+   - `WebSocket` (`Socket.IO`)
+   - `REST API`
    - `SMTP`
-   - `WebSocket`
 
 5. **Safety:**
    - `HTTPS`
+   - `JWT` & `js-cookie`
    - `bcrypt`
 
 6. **Other technologies:**
    - `Git`
-   - `Cloudinary`
+   - `LocalStorage` (theme persistence)
 
 7. **Adaptability:**
    - `CSS Media Queries`
-   - `Flexbox`
-   - `Grid`
+   - `CSS Grid` & `Flexbox`
    - `Tailwind CSS Utilities`
 
 ---
 
-The project involves the creation of a convenient and secure tool for storing communication with the ability to add photos, edit and quickly access chats. The program provides high security through encryption, as well as adaptive design for various devices. The project includes stages of interface development, functionality, testing, and support, along with personalization options and user status features to enhance the user experience.
-
-With `WebSocket` integration, users will experience real-time updates, online status visibility, and an unread message counter, along with sound notifications for new messages, making the messenger more interactive and responsive.
+The project involves the creation of a convenient and secure real-time communication tool with avatar uploads, message editing, and instant chat access. The application provides strong security through encryption and token authentication, adaptive design across devices, live `WebSocket` updates, sound notifications, and flexible visual customization.
