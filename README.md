@@ -17,7 +17,7 @@ Messenger is a real-time digital communication web application that allows you t
 2. **User Registration:**
    - Account creation form with email, display name, and password fields.
 
-![Registration](public/img//readme/registration.png)
+![Registration](/public/img/readme/registration.png)
 
 - Real-time client-side form validation powered by `Formik` and `Yup`.
 

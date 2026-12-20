@@ -1,7 +1,7 @@
-import React from 'react'; 
+import React from 'react';
 import '../../src/scss/main.scss';
 import { Roboto } from 'next/font/google';
-import { ScreenSizeProvider } from "../contexts/screenSizeContext";
+import { ScreenSizeProvider } from '../contexts/screenSizeContext';
 import ReduxProvider from '@/components/ReduxProvider';
 import InstallTheme from '@/components/InstallTheme';
 import Refresh from '@/components/Refresh';
@@ -22,7 +22,7 @@ export const metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://www.example.com/',
+    url: 'https://messenger-uau5.vercel.app',
     title: 'Messenger',
     description: 'This is an application for communication.',
     site_name: 'Messenger',
@@ -31,18 +31,16 @@ export const metadata = {
 
 const RootLayout = ({ children }: { children: React.ReactNode }) => {
   return (
-     <ReduxProvider>
+    <ReduxProvider>
       <ScreenSizeProvider>
-        <WebSocket/>
-        <Refresh/>
-        <InstallTheme/>
-    <html lang="en" className={roboto.className}>
-        <body>                
-          {children}
-        </body>
-      </html>
+        <WebSocket />
+        <Refresh />
+        <InstallTheme />
+        <html lang="en" className={roboto.className}>
+          <body>{children}</body>
+        </html>
       </ScreenSizeProvider>
-      </ReduxProvider>
+    </ReduxProvider>
   );
 };
 
