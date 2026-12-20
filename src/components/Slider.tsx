@@ -2,9 +2,9 @@ import React, { useState, useEffect } from 'react';
 
 const Slider = () => {
   const slides = [
-    { id: 1, media: '/slider/video1.mp4' },
-    { id: 2, media: '/slider/video2.mp4' },
-    { id: 3, media: '/slider/video3.mp4' },
+    { id: 1, media: '/videos/slider/video1.mp4' },
+    { id: 2, media: '/videos/slider/video2.mp4' },
+    { id: 3, media: '/videos/slider/video3.mp4' },
   ];
 
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -15,7 +15,7 @@ const Slider = () => {
 
   const handlePrev = () => {
     setCurrentIndex((prevIndex) =>
-      prevIndex === 0 ? slides.length - 1 : prevIndex - 1
+      prevIndex === 0 ? slides.length - 1 : prevIndex - 1,
     );
   };
 

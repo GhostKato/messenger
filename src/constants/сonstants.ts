@@ -4,10 +4,4 @@
 export const SOCKET_URL = 'wss://server-messenger.onrender.com';
 export const BACKEND_DOMAIN = 'https://server-messenger.onrender.com';
 
-export const BASE_PHOTO_URL = '/photo.jpg';
-
-
-
-
-
-
+export const BASE_PHOTO_URL = '/img/photo.jpg';

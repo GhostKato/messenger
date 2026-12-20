@@ -4,7 +4,7 @@
 
 Messenger is a real-time digital communication web application that allows you to stay in touch effortlessly. This project aims to create a convenient, intuitive, and customizable platform for instant messaging with important people in your personal life or business.
 
-![Welcome](/public/readme/welcome.png)
+![Welcome](/public/img/readme/welcome.png)
 
 ## Features:
 
@@ -12,32 +12,32 @@ Messenger is a real-time digital communication web application that allows you t
    - Interactive welcome page with an auto-playing video carousel (`Slider`) and quick navigation to registration or login.
    - Personalized greeting screen with user avatar and automatic 3-second countdown redirect to chats after signing in.
 
-![Welcome-user](/public/readme/welcome-user.png)
+![Welcome-user](/public/img/readme/welcome-user.png)
 
 2. **User Registration:**
    - Account creation form with email, display name, and password fields.
 
-![Registration](/public/readme/registration.png)
+![Registration](public/img//readme/registration.png)
 
 - Real-time client-side form validation powered by `Formik` and `Yup`.
 
-![Registration-variant](/public/readme/registration-variant.png)
+![Registration-variant](/public/img/readme/registration-variant.png)
 
 3. **User Login & Session Persistence:**
    - Secure sign-in form with persistent sessions via HTTP cookies (`js-cookie`) and automatic token refresh.
 
-![Login](/public/readme/login.png)
+![Login](/public/img/readme/login.png)
 
 - Instant validation feedback for credentials before submission.
 
-![Login-variant](/public/readme/login-variant.png)
+![Login-variant](/public/img/readme/login-variant.png)
 
 4. **Contacts Sidebar & Real-Time Status:**
    - Searchable user list with instant filtering by name.
    - Live `online` / `offline` status indicators updated in real time via `Socket.IO` (`WebSocket`).
    - Unread message counters per contact and audio notification alerts (`/sounds/message.mp3`) for incoming messages.
 
-![Sidebar](/public/readme/sidebar.png)
+![Sidebar](/public/img/readme/sidebar.png)
 
 5. **Customizable Themes & Appearance:**
    - Personalize the interface in real time with settings saved in `localStorage`:
@@ -46,22 +46,22 @@ Messenger is a real-time digital communication web application that allows you t
      - **Interaction color:** `Pulse Red`, `Astral Purple`, `Lightning Yellow`, `Velocity Green`.
      - **Chat wallpaper:** 4 selectable background images.
 
-![Themes](/public/readme/themes.png)
+![Themes](/public/img/readme/themes.png)
 
 6. **Profile Management & Photo Upload:**
    - Update user profile details (name, email, password) and upload a custom avatar with live image preview via a modal form (`Cloudinary` integration).
 
-![Modal](/public/readme/modal.png)
+![Modal](/public/img/readme/modal.png)
 
 7. **Real-Time Messaging:**
    - Instant message delivery and live updates synchronized via `WebSocket`.
 
-![Message](/public/readme/message.png)
+![Message](/public/img/readme/message.png)
 
 8. **Editing & Deleting Messages:**
    - Inline message editing and deletion controls for sent messages with instant updates for both users.
 
-![Message edit](/public/readme/message-edit.png)
+![Message edit](/public/img/readme/message-edit.png)
 
 9. **Adaptive Design:**
    - Responsive mobile-first layout (`ScreenSizeProvider` + CSS Grid + Tailwind CSS) that seamlessly switches between single-pane mobile navigation and split-screen tablet/desktop chat views.
@@ -69,15 +69,18 @@ Messenger is a real-time digital communication web application that allows you t
 ## Stages of implementation:
 
 1. **Interface design:**
+
    - Developing responsive layouts for welcome, authentication, sidebar, and chat pages.
    - Building a dynamic CSS custom property theme engine (`SASS` + `Tailwind CSS`) with animated gradient backgrounds.
 
 2. **Functionality development:**
+
    - Integrating `REST API` (`Axios`) and `Socket.IO` (`WebSocket`) for real-time messaging, unread notifications, and live user statuses.
    - Implementing user authentication, cookie-based session persistence, and `Cloudinary` avatar uploads.
    - Adding real-time user search, sound notifications, and persistent theme customization.
 
 3. **Testing:**
+
    - Conducting cross-device and real-time `WebSocket` synchronization tests across mobile, tablet, and desktop viewports.
 
 4. **Launch and support:**
@@ -95,10 +98,12 @@ Messenger is a real-time digital communication web application that allows you t
 ## Technologies used:
 
 1. **Programming languages:**
+
    - `TypeScript`
    - `JavaScript`
 
 2. **Frameworks and Libraries:**
+
    - `Next.js 15` (`App Router`)
    - `React 19`
    - `Redux Toolkit` & `React Redux`
@@ -109,20 +114,24 @@ Messenger is a real-time digital communication web application that allows you t
    - `SASS / SCSS`
 
 3. **Databases & Storage:**
+
    - `MongoDB`
    - `Cloudinary` (avatar storage)
 
 4. **API Integration:**
+
    - `WebSocket` (`Socket.IO`)
    - `REST API`
    - `SMTP`
 
 5. **Safety:**
+
    - `HTTPS`
    - `JWT` & `js-cookie`
    - `bcrypt`
 
 6. **Other technologies:**
+
    - `Git`
    - `LocalStorage` (theme persistence)
 
