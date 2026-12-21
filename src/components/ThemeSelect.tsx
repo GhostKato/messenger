@@ -4,13 +4,13 @@ import React from 'react';
 import { Formik, Field, FormikHelpers } from 'formik';
 
 type ThemeSelectProps = {
-  type: 'sidebar' | 'interaction' | 'receiving' | 'image'; 
-}
+  type: 'sidebar' | 'interaction' | 'receiving' | 'image';
+};
 
 const handleThemeChange = (
-  e: React.ChangeEvent<HTMLSelectElement>, 
-  setFieldValue: FormikHelpers<{ theme: string }>['setFieldValue'], 
-  type: 'sidebar' | 'interaction' | 'receiving' | 'image'
+  e: React.ChangeEvent<HTMLSelectElement>,
+  setFieldValue: FormikHelpers<{ theme: string }>['setFieldValue'],
+  type: 'sidebar' | 'interaction' | 'receiving' | 'image',
 ) => {
   const newValue = e.target.value;
   setFieldValue('theme', newValue);
@@ -24,7 +24,6 @@ const handleThemeChange = (
 };
 
 const ThemeSelect: React.FC<ThemeSelectProps> = ({ type }) => {
-  
   const themeOptions = {
     sidebar: [
       { value: '', label: 'Midnight Blue' },
@@ -44,39 +43,48 @@ const ThemeSelect: React.FC<ThemeSelectProps> = ({ type }) => {
       { value: 'yellow', label: 'Yellow' },
       { value: 'blue', label: 'Blue' },
     ],
-     image: [
+    image: [
       { value: '', label: 'One' },
-       { value: 'two', label: 'Two' },
-       { value: 'three', label: 'Three' },
-        { value: 'four', label: 'Four' },      
+      { value: 'two', label: 'Two' },
+      { value: 'three', label: 'Three' },
+      { value: 'four', label: 'Four' },
     ],
   };
 
   return (
     <Formik
-      initialValues={{ theme: localStorage.getItem(type) || '' }}
+      initialValues={{
+        theme:
+          typeof window !== 'undefined' ? localStorage.getItem(type) || '' : '',
+      }}
       onSubmit={() => {}}
     >
       {({ setFieldValue }) => (
         <div className="theme-select flex flex-col justify-center items-center">
           <label htmlFor={type} className="block mb-2">
             {type === 'sidebar'
-             ? 'Main color'
-             : type === 'interaction'
-             ? 'Interaction color'
-             : type === 'image'
-             ? 'Image'
-             : 'Message color'}
+              ? 'Main color'
+              : type === 'interaction'
+                ? 'Interaction color'
+                : type === 'image'
+                  ? 'Image'
+                  : 'Message color'}
           </label>
           <Field
             as="select"
             id={type}
             name="theme"
             className="rounded-full  w-[140px] p-[5px] text-center border-2 border-border hover:border-interaction"
-            onChange={(e: React.ChangeEvent<HTMLSelectElement>) => handleThemeChange(e, setFieldValue, type)} 
+            onChange={(e: React.ChangeEvent<HTMLSelectElement>) =>
+              handleThemeChange(e, setFieldValue, type)
+            }
           >
             {themeOptions[type].map((option) => (
-              <option key={option.value} value={option.value} className='bg-main border-2'>
+              <option
+                key={option.value}
+                value={option.value}
+                className="bg-main border-2"
+              >
                 {option.label}
               </option>
             ))}

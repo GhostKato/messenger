@@ -16,36 +16,38 @@ type SidebarItemProps = {
   src: string;
   alt: string;
   status: string;
-}
+};
 
 export default function SidebarItem({
   userId,
   current,
-  pathname, 
+  pathname,
   children,
   src,
   alt,
-  status
+  status,
 }: SidebarItemProps) {
-
   const dispatch = useDispatch<AppDispatch>();
   const notification = useSelector(selectNotification) as NotificationType[];
-  const notificationFilter = notification.filter((ntf) => ntf.fromId === userId);  
+  const notificationFilter = notification.filter(
+    (ntf) => ntf.fromId === userId,
+  );
   const notificationIds = notificationFilter.map((ntf) => ntf._id);
   const notificationCount = notificationFilter.length;
 
-   const handleClick = () => {
-  if (notificationIds.length > 0) {      
-    dispatch(deleteNotifications({ ids: notificationIds })); 
-  }
-};
+  const handleClick = () => {
+    if (notificationIds.length > 0) {
+      dispatch(deleteNotifications({ ids: notificationIds }));
+    }
+  };
 
   return (
-    <li className={clsx(
-          'flex border: border-border hover:border-interaction h-[60px] w-[100%] rounded-full relative border-2 shadow-custom-inset',
-          current &&
-            'bg-interaction border: border-interaction',
-        )}>
+    <li
+      className={clsx(
+        'flex border-border hover:border-interaction h-[60px] w-[100%] rounded-full relative border-2 shadow-custom-inset',
+        current && 'bg-interaction border-interaction',
+      )}
+    >
       <Link
         href={pathname}
         className={clsx(
@@ -55,23 +57,25 @@ export default function SidebarItem({
         )}
         onClick={handleClick}
       >
-        <div className='rounded-full w-[50px] h-[50px] overflow-hidden shadow-custom'>
+        <div className="rounded-full w-[50px] h-[50px] overflow-hidden shadow-custom">
           <Image
             className="object-contain"
             src={src}
             alt={alt}
-            width={50} 
-            height={50}            
+            width={50}
+            height={50}
           />
         </div>
         <span className="text-xl md:text-2xl text-zinc-50">{children}</span>
-        <span className={clsx(
-  "font-medium rounded-full p-2 shadow-custom-inset",
-  status === "online" ? "text-green-700" : "text-red-700",
-  current && "bg-main border border-interaction"
-)}>
-  {notificationCount > 0 ? notificationCount : status}
-</span>
+        <span
+          className={clsx(
+            'font-medium rounded-full p-2 shadow-custom-inset',
+            status === 'online' ? 'text-green-700' : 'text-red-700',
+            current && 'bg-main border border-interaction',
+          )}
+        >
+          {notificationCount > 0 ? notificationCount : status}
+        </span>
       </Link>
     </li>
   );
